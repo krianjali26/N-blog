@@ -1,16 +1,16 @@
 ## N-blog
 
-使用 Express + MongoDB 搭建多人博客
+ Express + MongoDB Building a multi-user blog
 
-## 开发环境
+## Development Environment
 
 - Node.js: `8.9.1`
 - MongoDB: `3.4.10`
 - Express: `4.16.2`
 
-## 目录
+## Table of contents
 
-- 开发环境搭建
+- Development environment setup
     - [Node.js 的安装与使用](https://github.com/nswbmw/N-blog/blob/master/book/1.1%20Node.js%20%E7%9A%84%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8.md)
         - [安装 Node.js](https://github.com/nswbmw/N-blog/blob/master/book/1.1%20Node.js%20%E7%9A%84%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8.md#111-安装-nodejs)
         - [n 和 nvm](https://github.com/nswbmw/N-blog/blob/master/book/1.1%20Node.js%20%E7%9A%84%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8.md#112-n-和-nvm)
